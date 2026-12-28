@@ -128,16 +128,6 @@
       <div class="d-flex flex-row justify-content-center">
         <footer>
           <div class="text-center">
-            {if $footer_prev_page}
-            <a href="{$footer_prev_page}" class="btn btn-secondary btn-lg rounded-0" role="button">Newer Posts</a>
-            {/if}
-
-            {if $footer_next_page}
-            <a href="{$footer_next_page}" class="btn btn-secondary btn-lg rounded-0" role="button">Older Posts</a>
-            {/if}
-          </div>
-
-          <div class="text-center">
             {if $template_option.footer_text_toggle == 'true'}
             <p>{$template_option.footer_text}</p>
             {/if}
