@@ -2,12 +2,12 @@
   <li class="nav-item">
     <a class="nav-link" href="/" title="Blog">Blog</a>
   </li>
-  <li class="nav-link">
-    <a class="nav-item" href="https://www.liketoknow.it/budgetbabe" target="_blank" title="Budgetbabe LTK">Shop My LTK</a>
-  </i>
-  <li class="nav-link">
-    <a class="nav-item" href="https://www.amazon.com/shop/budgetbabe" target="_blank" title="Budgetbabe Amazon Storefront">Amazon Storefront</a>
-  </i>
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.liketoknow.it/budgetbabe" target="_blank" title="Budgetbabe LTK">Shop My LTK</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.amazon.com/shop/budgetbabe" target="_blank" title="Budgetbabe Amazon Storefront">Amazon Storefront</a>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="/categories/23-Gift-Guides" title="Gift Guides">Gift Guides</a>
   </li>
